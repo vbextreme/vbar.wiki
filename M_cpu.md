@@ -20,7 +20,10 @@ example format all cpu with 1 decimal
 ```
 format[0] = 4.1
 ```
-
+## Icon
+```
+icon = "💻"
+```
 ## Example
 show current icon with cpu%
 ```
