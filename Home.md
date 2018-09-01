@@ -5,7 +5,7 @@ I wanted more information to display and a management of the bar from the keyboa
 
 * [build](https://github.com/vbextreme/vbar/wiki/Build)
 * [configure](https://github.com/vbextreme/vbar/wiki/Configure)
-* [Module]()
+* [Module](https://github.com/vbextreme/vbar/wiki/Module)
 * [make your module]()
 * [troubleshoot]()
 

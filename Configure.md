@@ -46,18 +46,100 @@ Comment
 ```
 # this is comment
 ```
+## interpreter
+text.long, text.short and event support interpretate command<br/>
+### Enviroment
+interpreter start with dollar sign.<br/>
+numeric value specific enviroment module
+```
+$0
+$1
+$2
+$n
+```
+### Icon
+at sign specific the current icon value
+```
+$@
+```
+### Action
+interpreter can execute some action
+```
+${action(var,var,...)}
+```
+### Set
+set value for specific module
+```
+${set(instance,name,attribute,value)}
+```
+example hide cpu module on event
+```
+event = "${set(cpu,generic,hide,1)}"
+```
+### Toggle
+Invert value, not all attribute support this action
+```
+${toggle(instance,name,attribute)}
+```
+example nvert hide cpu module on event
+```
+event = "${toggle(cpu,generic,hide)}"
+```
+### Event
+the event attribute execute action or spawn command<br/>
+execute urxvt when module event as triggered
+```
+event = "urxvt"
+```
 ## Base config
 after lanch vbar search base config file, this file contains modules you want to load and the common configurations.<br/>
-Before select module to load you can specific the common attribute for module, not all window manager support all value but not generate error.
+Before select module to load you can specific the common attribute for module, not all window manager support all value but not generate error.<br/>
+Every attribute can be replaced on module/config file, each module export extra attribute.
 ```
+# time in ms to refresh module
+refresh = 1000
+
+# enable blink
+blink = 1
+
+#text color
 color = 0xFF
+
+# background color
 background = 0x0
+
+# border color
 border = 0xFFFFFF
+
+# minimal width
 min_width = 300
+
+# align of text
 align = center
+
+# line separator
 separator = 1
-separator_block_width = 1
+
+# distance for block
+separator\_block\_width = 1
+
+# enable markup
 markup = 0
+
+# hide module, hidden module is not refresh and not eventable
+hide = 0
+
+# text to be display
+text.long = ""
+
+# short text to be display
+text.short = ''
+
+# force to use text.short
+text.short.enable = 0
+
+# event for triggered module
+event = ''
 ```
 after setting common attribute can load module<br/>
 if module not as in default directory change property before load
@@ -69,4 +151,4 @@ now you can load module
 module.load = cpu
 ```
 ## Module config
-see wiki page [module]() for configure module
+see wiki page [module](https://github.com/vbextreme/vbar/wiki/Module) for configure module
