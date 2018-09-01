@@ -1,7 +1,7 @@
 # Build wiki
 before build check you have dependencies:<br/>
 ```
-meson gperf
+ninja meson gperf
 ```
 first clone project and enter in directory , generate generic config in dir build and enter in build directory
 ```
@@ -16,7 +16,7 @@ $ cd build
 $ meson configure
 ```
 
-### Optional select window manager
+### Select window manager
 the build system try to find your window manager, but if you have more wm installed meson get first find.<br/>
 select from:
 ```
@@ -27,13 +27,13 @@ configure
 ```
 $ meson configure -Dwm=i3wm
 ```
-### Optional disable optimization
+### Disable optimization
 default build optimization are enabled, for disable
 ```
 $ meson configure -Doptimize=0
 ```
  
-### Optional disable module
+### Disable module
 default all module are build, you can disable one or more module<br/>
 module name:
 ```
@@ -53,7 +53,7 @@ example, disable cpufreq and wireless
 $ meson configure -DMcpufreq=0 -DMwireless=0
 ```
 
-### Optional enable debug
+### Enable debug
 default debug are disable.</br>
 have 4 level of debug:
 ```
@@ -78,7 +78,7 @@ $ ninja
 ## Install
 installing is optional, you can execute without install.
 ```
-ninja install
+# ninja install
 ```
 
 
