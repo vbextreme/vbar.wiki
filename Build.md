@@ -1,5 +1,5 @@
 # Build wiki
-before build check you have dependencies:</br>
+before build check you have dependencies:<br/>
 ```
 meson gperf
 ```
@@ -17,7 +17,7 @@ $ meson configure
 ```
 
 ### Optional select window manager
-the build system try to find your window manager, but if you have more wm installed meson get first find.</br>
+the build system try to find your window manager, but if you have more wm installed meson get first find.<br/>
 select from:
 ```
 i3wm
@@ -34,7 +34,7 @@ $ meson configure -Doptimize=0
 ```
  
 ### Optional disable module
-default all module are build, you can disable one or more module</br>
+default all module are build, you can disable one or more module<br/>
 module name:
 ```
 Mcpu
