@@ -81,19 +81,3 @@ installing is optional, you can execute without install.
 # ninja install
 ```
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
