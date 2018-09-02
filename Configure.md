@@ -103,15 +103,19 @@ refresh = 1000
 blink = 1
 
 #text color
+# -1 disable
 color = 0xFF
 
 # background color
+# -1 disable
 background = 0x0
 
 # border color
+# -1 disable
 border = 0xFFFFFF
 
 # minimal width
+# -1 disable
 min_width = 300
 
 # align of text

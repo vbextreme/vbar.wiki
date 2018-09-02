@@ -1,7 +1,7 @@
-# Cpu config wiki
+# Cpufreq config wiki
 ## Module Specific Attribute
 ```
-# unit, view value is read value / unit
+# unit, view value is read value / unit, 1 unit == 1 Mhz
 unit = 1000
 ```
 ## Enviroment
