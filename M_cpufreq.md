@@ -1,4 +1,5 @@
 # Cpufreq config wiki
+Show cpu frequency and governor
 ## Module Specific Attribute
 ```
 # unit, view value is read value / unit, 1 unit == 1 Mhz

@@ -1,13 +1,13 @@
 # Configure wiki
-first of all enable vbar on your wm, example on i3wm<br/>
+first of all enable vbar on your [window manager](https://github.com/vbextreme/vbar/wiki/WM), example on i3wm<br/>
 edit ~/.config/i3/config
 ```
 bar{
 	status_command vbar
 }
 ```
-vbar can run without configuration file but isn't usefull<br/>
-vbar have some config themes, you can view name with
+vbar need a configuration file for run<br/>
+we have some config themes, you can view name with
 ```
 $ ls themes
 ```
@@ -96,7 +96,12 @@ after lanch vbar search base config file, this file contains modules you want to
 Before select module to load you can specific the common attribute for module, not all window manager support all value but not generate error.<br/>
 Every attribute can be replaced on module/config file, each module export extra attribute.
 ```
+# Module have two name, Instance isn't configurable, Name is configurable by user
+# can load multiple module with differnt name
+name = modulename
+
 # time in ms to refresh module
+# time -1 refresh only at boot
 refresh = 1000
 
 # enable blink

@@ -1,4 +1,5 @@
 # Cpu config wiki
+Show cpu usage 
 ## Module Specific Attribute
 ```
 # blink when cpu % > blink.on

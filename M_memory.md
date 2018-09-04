@@ -1,4 +1,5 @@
 # Memory config wiki
+Show memory usage and others info
 ## Module Specific Attribute
 ```
 # unit, view value is read value / unit, 1 unit == 1 kb
