@@ -8,5 +8,6 @@ I wanted more information to display and a management of the bar from the keyboa
 * [window manager](https://github.com/vbextreme/vbar/wiki/WM)
 * [module](https://github.com/vbextreme/vbar/wiki/Module)
 * [make your module]()
-* [troubleshoot]()
+* [troubleshoot](https://github.com/vbextreme/vbar/wiki/Throubleshoot)
+
 

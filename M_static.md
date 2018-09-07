@@ -1,5 +1,5 @@
 # Static config wiki
-Static module is a simple module for display only a text without refresh
+Static module is a simple module for display only a text without refresh, change the default module name, generic, for refer a submodule
 ## Module Specific Attribute
 ```
 ```
@@ -17,6 +17,7 @@ icon = "⊶"
 ## Example
 show current icon and execute event on press
 ```
+name=mytest
 text.long = "$@"
 event = "urxvt"
 ```
