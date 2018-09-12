@@ -104,8 +104,14 @@ name = modulename
 # time -1 refresh only at boot
 refresh = 1000
 
-# enable blink
+# enable blink urgent mode
 blink = 1
+# enable blink background color
+blink = 2
+# enable blink foreground color
+
+# set blink color
+blink.color = 0xFF0000
 
 #text color
 # -1 disable
