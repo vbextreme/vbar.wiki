@@ -7,22 +7,33 @@ unit = 1000
 ```
 ## Enviroment
 ```
-$0 scaling min fq
-$1 scaling max fq
-$2 scaling current fq
-$3 available governor
-$4 current governor
+$0 available governor
+
+$1 scaling min fq core 0
+$2 scaling max fq core 0
+$3 scaling current fq core 0
+$4 current governor core 0
+$5 scaling min fq core 1
+$6 scaling max fq core 1
+$7 scaling current fq core 1
+$8 current governor core 1
+
+# CORE*4+1 scaling min fq core N
+# CORE*4+2 scaling max fq core N
+# CORE*4+3 scaling current fq core N
+# CORE*4+4 current governor core N
+
 ```
 ## Formatting
 for formatting enviroment 
 ```
-# double
-format[0] = 4.2
-format[1] = 4.2
-format[2] = 4.2
 # string
-format[3] = ''
-format[4] = ''
+format[0] = ''
+format[CORE*4+1] = ''
+# double
+format[CORE*4+2] = 4.2
+format[CORE*4+3] = 4.2
+format[CORE*4+4] = 4.2
 ```
 example format scaling current fq with 1 decimal
 ```
