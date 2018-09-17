@@ -13,6 +13,7 @@
 		* [wireless](https://github.com/vbextreme/vbar/wiki/M_wireless)
 		* [temperature](https://github.com/vbextreme/vbar/wiki/M_temperature)
 		* [ipc](https://github.com/vbextreme/vbar/wiki/M_ipc)
+		* [ip](https://github.com/vbextreme/vbar/wiki/M_ip)
 	* [make your module]()
 	* [troubleshoot](https://github.com/vbextreme/vbar/wiki/Throubleshoot)
 
