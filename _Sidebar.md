@@ -14,6 +14,7 @@
 		* [temperature](https://github.com/vbextreme/vbar/wiki/M_temperature)
 		* [ipc](https://github.com/vbextreme/vbar/wiki/M_ipc)
 		* [ip](https://github.com/vbextreme/vbar/wiki/M_ip)
+		* [weather](https://github.com/vbextreme/vbar/wiki/M_weather)
 	* [make your module]()
 	* [troubleshoot](https://github.com/vbextreme/vbar/wiki/Throubleshoot)
 

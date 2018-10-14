@@ -64,11 +64,11 @@ have 4 level of debug:
 ```
 for enable debug full
 ```
-meson -Ddebug=4
+meson -Debug=4
 ```
 if you redirect on pts you can enable color
 ```
-meson -Ddolor=1
+meson -Dolor=1
 ```
 ## Make
 ```

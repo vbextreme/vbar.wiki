@@ -11,3 +11,4 @@
 * [temperature](https://github.com/vbextreme/vbar/wiki/M_temperature) show temperature
 * [ipc](https://github.com/vbextreme/vbar/wiki/M_ipc) controll your bar with keybord or extern software
 * [ip](https://github.com/vbextreme/vbar/wiki/M_ip) show local and remote ip
+* [weather](https://github.com/vbextreme/vbar/wiki/M_weather) show weather info
